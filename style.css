@@ -170,11 +170,9 @@ main{width:min(94vw,calc((100svh - env(safe-area-inset-top) - env(safe-area-inse
 .customer.served,.customer.holding{pointer-events:none}
 .customer.holding .bubble{pointer-events:auto}
 .customer.holding .hug{visibility:visible}
-.customer.ready .feet{transform:translateY(-7px)}
-.customer .feet{transition:transform .12s}
 .customer .hug{transform-origin:50px 102px}
-.customer.caught .hug{animation:hug .24s ease-out}
-@keyframes hug{0%{transform:scale(1.23) rotate(-10deg)}60%{transform:scale(.94)}}
+.customer.caught .hug{animation:hug .15s ease-out}
+@keyframes hug{0%{transform:scale(.48) rotate(-9deg)}42%{transform:scale(1.14) rotate(4deg)}100%{transform:scale(1)}}
 @media(prefers-reduced-motion:no-preference){
  .customer{--lag:0s}
  .customer:nth-child(2){--lag:-1.28s}
