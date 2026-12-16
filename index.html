@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>汽水叠叠乐 · 街角自贩机</title>
+<meta name="theme-color" content="#fff8e8">
+<meta name="description" content="街角的小动物们排队来买汽水。看准下一单，用最少的搬动清空售货机！">
+<link rel="stylesheet" href="style.css?v=12">
+</head>
+<body>
+<div class="street"></div>
+<main>
+<section id="orders" aria-live="polite"></section>
+<div class="cabinet">
+<header><button id="menu" aria-label="关卡"></button><h1><i aria-hidden="true">汽<br>水</i><span>汽水叠叠乐<small>まちかどソーダ</small></span></h1><button id="sound"></button></header>
+<section class="machine">
+<div class="status"><button id="level"></button><div class="progress"><i></i><b></b></div><div id="stars"></div></div>
+<div id="rack"></div>
+<div id="strip" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+<div id="buffer"></div>
+<footer><button id="undo">撤销</button><button id="queue">订单</button><button id="hint">提示</button><button id="restart">重开</button></footer>
+<div class="base" aria-hidden="true"><i></i><div id="chute"><span>▼　取出口　▼</span></div> <i></i></div>
+</section>
+</div>
+</main>
+<dialog><h2></h2><div id="body"></div><div id="actions"></div></dialog>
+<script src="soda.0badff4.js"></script>
+</body></html>
