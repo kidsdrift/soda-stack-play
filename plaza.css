@@ -1,0 +1,55 @@
+[hidden]{display:none!important}
+#plaza{position:fixed;inset:0;background:#bdeaf7;isolation:isolate;overflow:hidden}
+#plaza:before{content:'';position:absolute;inset:-30px;background:url(plaza.jpg) center/cover;filter:blur(20px);opacity:.78;z-index:-1}
+#town{container-type:inline-size;position:relative;width:min(100%,63svh);height:100svh;margin:auto;overflow:hidden;background:url(plaza.jpg) center/100% 100%;box-shadow:0 0 50px #36526038;color:#40687c}
+#logo{position:absolute;top:20%;left:5%;width:90%;translate:0 -50%;filter:drop-shadow(0 1.1cqw .2cqw #427ca344);pointer-events:none}
+#town button{touch-action:manipulation}
+#town button:not(.local){font-family:"Hiragino Maru Gothic ProN","PingFang SC",system-ui,sans-serif;font-weight:900;border-radius:20cqw;background:linear-gradient(#fffef5,#fff2d5);border:.75cqw solid #fff;box-shadow:inset 0 -.8cqw #ffe3a9,0 1cqw #bf8861,0 1.8cqw 2.5cqw #71451d42;color:#885441}
+#town #settings,#town #friends{position:absolute;top:max(4.5cqw,env(safe-area-inset-top));height:max(44px,11cqw);z-index:2;box-shadow:inset 0 -.65cqw #f3e6c9,0 .9cqw #6197b5,0 1.5cqw 2cqw #366e8a33;color:#467694}
+#town #settings{right:5%;aspect-ratio:1}
+#town #friends{left:5%;padding:0 3.4cqw;font-size:4.25cqw;gap:2cqw}
+#friends .icon{color:#f18d78;width:6cqw;height:6cqw}
+#settings .icon{width:6.6cqw;height:6.6cqw}
+#playbar{position:absolute;bottom:max(5.8%,calc(env(safe-area-inset-bottom) + 12px));width:100%;display:grid;justify-items:center;gap:3.8cqw}
+#town #play{width:63cqw;height:17cqw;gap:2.6cqw;background:linear-gradient(#ff997c,#ff7463);box-shadow:inset 0 -1.2cqw #ed6356,inset 0 1cqw #ffb79b,0 1.45cqw #b35a42,0 2.6cqw 3cqw #aa664659;border:1cqw solid #fff8e1;font-size:6.65cqw;color:#fffdf1;text-shadow:0 .65cqw #c85441;letter-spacing:.3cqw}
+#play small{font-size:3.7cqw;padding:.9cqw 2.35cqw;letter-spacing:0;border-radius:8cqw;background:#c45242ab;box-shadow:inset 0 .45cqw #ab4e414d;text-shadow:none}
+#town #choose{font-size:4.5cqw;gap:2cqw;height:max(44px,11.6cqw);width:42cqw}
+#choose .icon{color:#e69253}
+#town button:not(.local):active{scale:.96}
+.local{position:absolute;width:var(--size);translate:-50% -100%;aspect-ratio:104/128}
+.local span,.local .pet{position:static;display:block;width:100%;height:100%;overflow:visible;transform-origin:center bottom}
+.local .pet{filter:drop-shadow(0 .9cqw .4cqw #8c623c42)}
+.local .hug,.portrait .hug,.local.happy .grin{visibility:visible}
+.local.happy .blinks{visibility:hidden}
+.local.happy:after{content:'♥';position:absolute;right:0;top:-8%;color:#ff7180;font-size:6cqw;-webkit-text-stroke:.45cqw white;paint-order:stroke fill}
+.album{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 5px}
+.portrait{font-size:clamp(11px,3.3vw,14px);white-space:nowrap}
+.portrait .pet{position:static;width:100%;display:block;margin-bottom:5px}
+.unknown .pet{filter:brightness(0) saturate(0);opacity:.17}
+.toggle{width:100%;justify-content:space-between;margin:10px auto;box-shadow:none}
+.toggle i{display:block;width:46px;border-radius:20px;background:#bfd0d5;padding:3px}
+.toggle i:before{content:'';display:block;border-radius:50%;background:white;width:20px;height:20px;transition:translate .18s}
+.toggle[aria-checked=true] i{background:#50c7ab}
+.toggle[aria-checked=true] i:before{translate:20px 0}
+dialog{border-radius:22px}
+#actions button{padding:0 10px}
+@media(prefers-reduced-motion:no-preference){
+ #logo{animation:arrival .55s ease-out,buoy 5s .6s ease-in-out infinite}
+ .walking span{animation:stepHop .335s ease-in-out infinite}
+ .walking .feet>g{animation:tinyFeet .335s ease-in-out infinite}
+ .walking .feet>g+g{animation-delay:-.167s}
+ .local:not(.walking) .hug{animation:sip var(--pace) var(--delay) infinite;transform-origin:50px 99px}
+ .local .blinks{animation:blink 4s var(--delay) infinite;transform-origin:50px 58px}
+ .local .tail{animation:swish 2s var(--delay) infinite;transform-origin:71px 109px}
+ .local .head{animation:breathe 2.4s var(--delay) infinite;transform-origin:50px 87px}
+ .local.happy .pet{animation:joy .55s ease-in-out}
+ .local.happy:after{animation:heart .9s both}
+ .still *,.still *:after{animation:none!important}
+ @keyframes arrival{0%{scale:.4;opacity:0}72%{scale:1.07}}
+ @keyframes buoy{50%{transform:translateY(-1.5cqw)}}
+ @keyframes stepHop{25%{transform:translateY(-4%) rotate(4deg)}75%{transform:translateY(-4%) rotate(-4deg)}}
+ @keyframes tinyFeet{25%{transform:translateY(-6px)}50%{transform:none}}
+ @keyframes sip{0%,7%,24%,55%,72%,100%{transform:none}11%,19%,59%,67%{transform:translateY(-22px) rotate(-23deg)}15%,63%{transform:translateY(-23px) rotate(-32deg)}}
+ @keyframes joy{38%{transform:translateY(-22%) rotate(7deg)}74%{transform:scale(1.1,.9)}}
+ @keyframes heart{0%{opacity:0;scale:.5}40%{opacity:1;scale:1.2}100%{translate:0 -90%;opacity:0}}
+}

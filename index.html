@@ -1,19 +1,33 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-type="software">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="page-type" content="software"><meta name="site-kind" content="gaming">
 <title>汽水叠叠乐 · 街角自贩机</title>
 <meta name="theme-color" content="#fff8e8">
 <meta name="description" content="街角的小动物们排队来买汽水。看准下一单，用最少的搬动清空售货机！">
 <link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="plaza.css">
 </head>
 <body>
 <div class="street"></div>
-<main>
+<section id="plaza" aria-label="汽水广场">
+<div id="town">
+<button id="friends" aria-label="常客图鉴"></button>
+<button id="settings" aria-label="设置"></button>
+<img id="logo" data-enter src="title.png" alt="汽水叠叠乐">
+<div id="locals"></div>
+<div id="playbar">
+<button id="play"></button>
+<button id="choose"></button>
+</div>
+</div>
+</section>
+<main hidden>
 <section id="orders" aria-live="polite"></section>
 <div class="cabinet">
-<header><button id="menu" aria-label="关卡"></button><h1><i aria-hidden="true">汽<br>水</i><span>汽水叠叠乐<small>まちかどソーダ</small></span></h1><button id="sound"></button></header>
+<header><button id="menu" aria-label="回到主页"></button><h1><i aria-hidden="true">汽<br>水</i><span>汽水叠叠乐<small>まちかどソーダ</small></span></h1><button id="sound"></button></header>
 <section class="machine">
 <div class="status"><button id="level"></button><div class="progress"><i></i><b></b></div><div id="stars"></div></div>
 <div id="rack"></div>
@@ -25,5 +39,5 @@
 </div>
 </main>
 <dialog><h2></h2><div id="body"></div><div id="actions"></div></dialog>
-<script src="soda.fixed.js"></script>
+<script src="soda.plaza.js"></script>
 </body></html>
