@@ -212,3 +212,7 @@ main{width:min(94vw,calc((100svh - env(safe-area-inset-top) - env(safe-area-inse
 #actions.won button{font-size:15px;min-height:44px}
 #actions.won button.primary{grid-column:1/-1;min-height:62px;font-size:23px;letter-spacing:.08em;border-radius:18px;background:linear-gradient(#ff9e82,#f66c59);color:white;border:2px solid #fff4cf;box-shadow:0 4px #c55d4d,inset 0 -3px #e86750;text-shadow:0 1px 2px #a13c39}
 #actions.won button:active{translate:0 2px}
+
+/* Leave the question mark clear even in a five-deep pile. */
+.slot[data-count="5"] .mystery.back{margin-left:1.2cqw}
+.slot[data-count="4"] .mystery.back{margin-left:.5cqw}
