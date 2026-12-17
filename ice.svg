@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 92" preserveAspectRatio="none">
  <defs>
   <linearGradient id="glass" x2=".28" y2="1">
-   <stop stop-color="#82d9fb" stop-opacity=".72"/><stop offset=".48" stop-color="#bdefff" stop-opacity=".45"/><stop offset="1" stop-color="#56afe8" stop-opacity=".74"/>
+   <stop stop-color="#82d9fb" stop-opacity=".43"/><stop offset=".23" stop-color="#bdefff" stop-opacity=".13"/><stop offset=".68" stop-color="#80dcff" stop-opacity=".12"/><stop offset="1" stop-color="#56afe8" stop-opacity=".74"/>
   </linearGradient>
  </defs>
  <rect x="1.5" y="1.5" width="97" height="89" rx="7" fill="url(#glass)" stroke="#579dce" stroke-width="3"/>
- <path fill="#fff" opacity=".34" d="M4 52L46 4H64L4 74ZM8 87L79 4H85L14 87ZM65 88L96 52V68L79 88Z"/>
- <path d="M5 10L16 5H91L82 11L77 24L73 11L63 14L48 8L27 11L23 21L18 12L13 13L10 32L5 29Z" fill="#f5ffff" opacity=".88"/>
- <path d="M4 84L11 61L18 78L29 72L40 86L53 81L66 85L76 73L81 78L89 58L96 76V87H6Z" fill="#bcf4ff" opacity=".8"/>
+ <path fill="#fff" opacity=".16" d="M4 52L46 4H64L4 74ZM8 87L79 4H85L14 87ZM65 88L96 52V68L79 88Z"/>
+ <path d="M5 10L16 5H91L82 11L77 18L73 11L63 14L48 8L27 11L23 15L18 12L13 13L10 23L5 25Z" fill="#f5ffff" opacity=".88"/>
+ <path d="M4 84L11 71L18 78L29 72L40 86L53 81L66 85L76 73L81 78L89 69L96 76V87H6Z" fill="#bcf4ff" opacity=".8"/>
  <path d="M5 86L18 78L33 86L51 83L75 87L88 72L96 82V88H6Z" fill="#edffff"/>
  <path d="M6 13V8Q6 5 11 5H89Q95 5 95 11V80Q95 87 89 87H11Q5 87 5 81V20" stroke="#edffff" stroke-width="2.6" stroke-linecap="round" fill="none"/>
- <path d="M15 27L17 34L23 36L17 38L15 45L13 38L7 36L13 34ZM86 19L88 26L94 28L88 30L86 37L84 30L78 28L84 26Z" fill="white"/>
+ <path d="M10 25L12 30L16 32L12 34L10 39L8 34L4 32L8 30ZM86 19L88 26L94 28L88 30L86 37L84 30L78 28L84 26Z" fill="white"/>
  <g fill="white"><circle cx="29" cy="24" r="2.2"/><circle cx="61" cy="19" r="1.6"/><circle cx="12" cy="54" r="1.8"/><circle cx="72" cy="69" r="2.4"/><circle cx="42" cy="74" r="1.6"/></g>
 </svg>

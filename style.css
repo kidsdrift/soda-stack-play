@@ -188,9 +188,8 @@ main{width:min(94vw,calc((100svh - env(safe-area-inset-top) - env(safe-area-inse
 }
 
 /* A sealed pane spans the products and the vending button together. */
-#rack .frozen:before{content:'';position:absolute;inset:0;z-index:6;background:url(ice.svg) center/100% 100% no-repeat;pointer-events:none}
+#rack .frozen:before{content:'';position:absolute;inset:0;z-index:6;background:url(ice.svg?v=2) center/100% 100% no-repeat;pointer-events:none}
 #rack .frozen:after{display:none}
-#rack .frozen .can{filter:saturate(.76) blur(.19cqw)}
-.ice-count{display:flex;align-items:center;justify-content:center;gap:.85cqw;position:absolute;z-index:7;min-width:13.4cqw;height:7.6cqw;padding:0 1.35cqw;background:linear-gradient(#428bc6,#286ca9);border:.55cqw solid #f3ffff;border-radius:6cqw;box-shadow:0 .55cqw 1cqw #27619863,inset 0 .35cqw #ffffff40;color:white;font:900 5.05cqw/1 ui-rounded,system-ui,sans-serif;font-variant-numeric:tabular-nums}
-.ice-count svg{width:5.1cqw;height:5.1cqw;color:#dcfbff}
+.ice-count{display:flex;align-items:center;justify-content:center;gap:.65cqw;position:absolute;bottom:.32cqw;z-index:7;min-width:11cqw;height:5.4cqw;padding:0 1cqw;background:linear-gradient(#428bc6,#286ca9);border:.38cqw solid #f3ffff;border-radius:6cqw;box-shadow:0 .55cqw 1cqw #27619863,inset 0 .35cqw #ffffff40;color:white;font:900 3.9cqw/1 ui-rounded,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.ice-count svg{width:4cqw;height:4cqw;color:#dcfbff}
 .ice-count b{font-weight:900}
