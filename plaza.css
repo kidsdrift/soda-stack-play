@@ -16,11 +16,9 @@
 #town #choose{font-size:4.5cqw;gap:2cqw;height:max(44px,11.6cqw);width:42cqw}
 #choose .icon{color:#e69253}
 #town button:not(.local):active{scale:.96}
-.local{position:absolute;width:var(--size);translate:-50% -100%;aspect-ratio:104/128}
+.local{position:absolute;width:var(--size);translate:-50% -100%;aspect-ratio:144/160}
 .local span,.local .pet{position:static;display:block;width:100%;height:100%;overflow:visible;transform-origin:center bottom}
 .local .pet{filter:drop-shadow(0 .9cqw .4cqw #8c623c42)}
-.local .hug,.portrait .hug,.local.happy .grin{visibility:visible}
-.local.happy .blinks{visibility:hidden}
 .local.happy:after{content:'♥';position:absolute;right:0;top:-8%;color:#ff7180;font-size:6cqw;-webkit-text-stroke:.45cqw white;paint-order:stroke fill}
 .album{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 5px}
 .portrait{font-size:clamp(11px,3.3vw,14px);white-space:nowrap}
@@ -36,20 +34,12 @@ dialog{border-radius:22px}
 @media(prefers-reduced-motion:no-preference){
  #logo{animation:arrival .55s ease-out,buoy 5s .6s ease-in-out infinite}
  .walking span{animation:stepHop .335s ease-in-out infinite}
- .walking .feet>g{animation:tinyFeet .335s ease-in-out infinite}
- .walking .feet>g+g{animation-delay:-.167s}
- .local:not(.walking) .hug{animation:sip var(--pace) var(--delay) infinite;transform-origin:50px 99px}
- .local .blinks{animation:blink 4s var(--delay) infinite;transform-origin:50px 58px}
- .local .tail{animation:swish 2s var(--delay) infinite;transform-origin:71px 109px}
- .local .head{animation:breathe 2.4s var(--delay) infinite;transform-origin:50px 87px}
  .local.happy .pet{animation:joy .55s ease-in-out}
  .local.happy:after{animation:heart .9s both}
  .still *,.still *:after{animation:none!important}
  @keyframes arrival{0%{scale:.4;opacity:0}72%{scale:1.07}}
  @keyframes buoy{50%{transform:translateY(-1.5cqw)}}
  @keyframes stepHop{25%{transform:translateY(-4%) rotate(4deg)}75%{transform:translateY(-4%) rotate(-4deg)}}
- @keyframes tinyFeet{25%{transform:translateY(-6px)}50%{transform:none}}
- @keyframes sip{0%,7%,24%,55%,72%,100%{transform:none}11%,19%,59%,67%{transform:translateY(-22px) rotate(-23deg)}15%,63%{transform:translateY(-23px) rotate(-32deg)}}
  @keyframes joy{38%{transform:translateY(-22%) rotate(7deg)}74%{transform:scale(1.1,.9)}}
  @keyframes heart{0%{opacity:0;scale:.5}40%{opacity:1;scale:1.2}100%{translate:0 -90%;opacity:0}}
 }
@@ -57,3 +47,10 @@ dialog{border-radius:22px}
 body:has(dialog[open]) #town *{animation-play-state:paused!important}
 #locals:has(:nth-child(11)) .pet{filter:none}
 @media(max-aspect-ratio:63/100){#plaza:before{display:none}}
+.local .pet,.portrait .pet{position:relative;inset:auto}
+@media(prefers-reduced-motion:no-preference){
+ .local:not(.walking,.happy) .kitten{animation:drinkFace var(--pace) var(--delay) steps(1,end) infinite}
+ .local:not(.walking,.happy) .paws{animation:liftDrink var(--pace) var(--delay) ease-in-out infinite}
+ @keyframes drinkFace{0%,24%,72%{background-position-y:var(--idle)}9%,57%{background-position-y:var(--sip)}}
+ @keyframes liftDrink{0%,6%,26%,54%,74%,100%{transform:none}12%,20%,60%,68%{transform:translateY(-36%) rotate(-19deg)}16%,64%{transform:translateY(-36%) rotate(-34deg)}}
+}
