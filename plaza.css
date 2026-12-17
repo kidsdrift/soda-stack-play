@@ -53,3 +53,7 @@ dialog{border-radius:22px}
  @keyframes joy{38%{transform:translateY(-22%) rotate(7deg)}74%{transform:scale(1.1,.9)}}
  @keyframes heart{0%{opacity:0;scale:.5}40%{opacity:1;scale:1.2}100%{translate:0 -90%;opacity:0}}
 }
+/* Freeze background motion during modal navigation on crowded plazas. */
+body:has(dialog[open]) #town *{animation-play-state:paused!important}
+#locals:has(:nth-child(11)) .pet{filter:none}
+@media(max-aspect-ratio:63/100){#plaza:before{display:none}}

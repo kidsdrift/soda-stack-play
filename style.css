@@ -193,3 +193,22 @@ main{width:min(94vw,calc((100svh - env(safe-area-inset-top) - env(safe-area-inse
 .ice-count{display:flex;align-items:center;justify-content:center;gap:.65cqw;position:absolute;bottom:.32cqw;z-index:7;min-width:11cqw;height:5.4cqw;padding:0 1cqw;background:linear-gradient(#428bc6,#286ca9);border:.38cqw solid #f3ffff;border-radius:6cqw;box-shadow:0 .55cqw 1cqw #27619863,inset 0 .35cqw #ffffff40;color:white;font:900 3.9cqw/1 ui-rounded,system-ui,sans-serif;font-variant-numeric:tabular-nums}
 .ice-count svg{width:4cqw;height:4cqw;color:#dcfbff}
 .ice-count b{font-weight:900}
+
+.district{display:flex;align-items:center;justify-content:space-between;color:#397590;font-size:19px}
+.district button{font-size:26px;width:46px;background:#e5f9f6}
+.district button:disabled{opacity:.28}
+.district small{display:block;font-size:13px;color:#7394a0}
+.levels .tile{min-height:54px}
+#rack .boxed{--start:-5.8cqw;--step:4.1cqw}
+#rack .boxed[data-count="1"]{--start:-4cqw}
+#rack .boxed[data-count="3"]{--step:3.35cqw}
+.carton{position:absolute;right:.35cqw;bottom:21%;width:7.7cqw;height:14cqw;background:linear-gradient(90deg,#ffd695,#ffba78);border:.38cqw solid #bf7a48;border-radius:.85cqw;box-shadow:inset 0 1.1cqw #ffecc3,0 .35cqw #995a37;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:1.35cqw .18cqw .3cqw}
+.carton:before{content:'';position:absolute;top:0;width:2.1cqw;height:1.65cqw;background:#c88750}
+.carton .mini{width:3.15cqw;height:5.35cqw}
+.carton.marked{outline:.6cqw solid #ffc040}
+.slot[data-layers="2"] .ice-count:before,.slot[data-layers="3"] .ice-count:before{content:'';width:1.5cqw;height:1.5cqw;rotate:45deg;background:white;box-shadow:1.55cqw -1.55cqw #b3efff;margin-right:2cqw}
+.slot[data-layers="3"] .ice-count:before{box-shadow:1.55cqw -1.55cqw #b3efff,3.1cqw -3.1cqw white;margin-right:4cqw}
+.ice-count.side{background:#356f92}
+.ice-count i{font:900 4.8cqw/1 system-ui}
+.ice-count.flavor{background:#477699;padding-left:5.3cqw}
+.ice-count.flavor .mini{position:absolute;left:.5cqw;bottom:-.15cqw;height:8.3cqw;width:4.8cqw;filter:drop-shadow(0 0 .35cqw white)}
